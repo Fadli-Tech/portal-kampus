@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::get('/kontak', function () {
     return view('kontak');
 });
+
+Route::get('/portal', function () {
+    return view('portal');
+});
